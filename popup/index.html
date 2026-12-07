@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <input id="toggle" type="image" src="../images/off.svg" width="100" />
+
+    <div class="delay-row">
+      <label for="delayText">Delay:</label>
+      <span id="delayText">5000</span>
+      <span>ms</span>
+    </div>
+
+    <input
+      type="range"
+      id="delay"
+      name="delay"
+      min="1000"
+      max="5000"
+      value="5000"
+      step="10"
+    />
+  </body>
+
+  <script src="script.js"></script>
+</html>

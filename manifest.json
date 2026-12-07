@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "AutoRefresher",
+  "version": "1.0",
+
+  "description": "Automatically refreshes webpages on loop if they fail to load - useful for kiosks.",
+
+  "icons": {
+    "48": "icons/autorefresher-48.png"
+  },
+  "permissions": ["webNavigation", "storage"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{537bd4fb-dc70-48b2-9503-44fd23f7b94f}",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "browser_action": {
+    "default_icon": "icons/autorefresher-32.png",
+    "theme_icons": [
+      {
+        "light": "icons/autorefresher-32.png",
+        "dark": "icons/autorefresher-32.png",
+        "size": 32
+      }
+    ],
+    "default_title": "AutoRefresher",
+    "default_popup": "popup/index.html"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  }
+}
